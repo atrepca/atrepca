@@ -1,6 +1,6 @@
 {
   "user": "atrepca",
-  "generated": "2026-11-30",
+  "generated": "2026-12-07",
   "prs": [
     {
       "repo": "example42/puppet-splunk",
@@ -206,7 +206,7 @@
     },
     "antonbabenko/terraform-skill": {
       "name": "antonbabenko/terraform-skill",
-      "stars": 2515,
+      "stars": 2527,
       "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
       "all_prs": "https://github.com/antonbabenko/terraform-skill/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "AI tooling",
@@ -238,7 +238,7 @@
     },
     "jdeath/rd200v2": {
       "name": "jdeath/rd200v2",
-      "stars": 154,
+      "stars": 156,
       "description": "RadonEye RD200 Version 2 Integration for Home Assistant",
       "all_prs": "https://github.com/jdeath/rd200v2/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Other",
@@ -246,7 +246,7 @@
     },
     "jeppesens/eufy-clean": {
       "name": "jeppesens/eufy-clean",
-      "stars": 237,
+      "stars": 238,
       "description": "Eufy Clean Home Assistant Custom Component",
       "all_prs": "https://github.com/jeppesens/eufy-clean/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Home automation",
@@ -262,7 +262,7 @@
     },
     "mail-in-a-box/mailinabox": {
       "name": "mail-in-a-box/mailinabox",
-      "stars": 15485,
+      "stars": 15491,
       "description": "Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box.",
       "all_prs": "https://github.com/mail-in-a-box/mailinabox/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Self-hosting",
@@ -286,7 +286,7 @@
     },
     "rvm/rvm": {
       "name": "rvm/rvm",
-      "stars": 5190,
+      "stars": 5185,
       "description": "Ruby enVironment Manager (RVM)",
       "all_prs": "https://github.com/rvm/rvm/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Dev tooling",
@@ -302,7 +302,7 @@
     },
     "terraform-aws-modules/terraform-aws-rds-aurora": {
       "name": "terraform-aws-modules/terraform-aws-rds-aurora",
-      "stars": 421,
+      "stars": 420,
       "description": "Terraform module to create AWS RDS Aurora resources \ud83c\uddfa\ud83c\udde6",
       "all_prs": "https://github.com/terraform-aws-modules/terraform-aws-rds-aurora/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "IaC",
@@ -326,7 +326,7 @@
     },
     "voxpupuli/puppet-mongodb": {
       "name": "voxpupuli/puppet-mongodb",
-      "stars": 90,
+      "stars": 91,
       "description": "mongodb installation",
       "all_prs": "https://github.com/voxpupuli/puppet-mongodb/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Config management",
@@ -365,7 +365,7 @@
       {
         "pr": 3,
         "x": 114.6,
-        "y": 131.1
+        "y": 130.9
       },
       {
         "pr": 4,
@@ -430,7 +430,7 @@
       {
         "pr": 16,
         "x": 818.9,
-        "y": 77.4
+        "y": 77.3
       },
       {
         "pr": 17,
@@ -445,7 +445,7 @@
       {
         "pr": 19,
         "x": 843.4,
-        "y": 122.4
+        "y": 122.2
       },
       {
         "pr": 20,
@@ -478,10 +478,10 @@
         "repo": "antonbabenko/terraform-skill",
         "text": "terraform-skill",
         "x": 706.9,
-        "y": 81.4,
+        "y": 81.3,
         "leader": false,
         "px": 818.9,
-        "py": 77.4,
+        "py": 77.3,
         "lx": 811.9
       },
       {
@@ -508,10 +508,10 @@
         "repo": "jdeath/rd200v2",
         "text": "rd200v2",
         "x": 785.8,
-        "y": 158.4,
+        "y": 158.2,
         "leader": true,
         "px": 843.4,
-        "py": 122.4,
+        "py": 122.2,
         "lx": 836.4
       },
       {
