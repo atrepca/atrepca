@@ -18,11 +18,11 @@ I'm a Site Reliability Engineer. I keep large production systems running, with m
 
 ### recent activity
 <!--START_SECTION:activity-->
+- 🗣 Commented on [#206](https://github.com/jeppesens/eufy-clean/issues/206) in [jeppesens/eufy-clean](https://github.com/jeppesens/eufy-clean)
+- 🗣 Commented on [#205](https://github.com/jeppesens/eufy-clean/issues/205) in [jeppesens/eufy-clean](https://github.com/jeppesens/eufy-clean)
 - 🗣 Commented on [#363](https://github.com/NicoIIT/ha-ble-adv/issues/363) in [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv)
 - 🗣 Commented on [#364](https://github.com/NicoIIT/ha-ble-adv/issues/364) in [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv)
 - ✔️ Closed issue [#364](https://github.com/NicoIIT/ha-ble-adv/issues/364) in [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv)
-- ✔️ Closed issue [#363](https://github.com/NicoIIT/ha-ble-adv/issues/363) in [NicoIIT/ha-ble-adv](https://github.com/NicoIIT/ha-ble-adv)
-- ❗️ Opened issue [#3](https://github.com/iluvdata/ha-chandler-legacy-view/issues/3) in [iluvdata/ha-chandler-legacy-view](https://github.com/iluvdata/ha-chandler-legacy-view)
 <!--END_SECTION:activity-->
 
 ---
