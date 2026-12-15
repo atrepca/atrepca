@@ -1,6 +1,6 @@
 {
   "user": "atrepca",
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "prs": [
     {
       "repo": "example42/puppet-splunk",
@@ -206,7 +206,7 @@
     },
     "antonbabenko/terraform-skill": {
       "name": "antonbabenko/terraform-skill",
-      "stars": 2527,
+      "stars": 2536,
       "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
       "all_prs": "https://github.com/antonbabenko/terraform-skill/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "AI tooling",
@@ -238,7 +238,7 @@
     },
     "jdeath/rd200v2": {
       "name": "jdeath/rd200v2",
-      "stars": 156,
+      "stars": 159,
       "description": "RadonEye RD200 Version 2 Integration for Home Assistant",
       "all_prs": "https://github.com/jdeath/rd200v2/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Other",
@@ -246,7 +246,7 @@
     },
     "jeppesens/eufy-clean": {
       "name": "jeppesens/eufy-clean",
-      "stars": 238,
+      "stars": 239,
       "description": "Eufy Clean Home Assistant Custom Component",
       "all_prs": "https://github.com/jeppesens/eufy-clean/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Home automation",
@@ -262,7 +262,7 @@
     },
     "mail-in-a-box/mailinabox": {
       "name": "mail-in-a-box/mailinabox",
-      "stars": 15491,
+      "stars": 15489,
       "description": "Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box.",
       "all_prs": "https://github.com/mail-in-a-box/mailinabox/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Self-hosting",
@@ -270,7 +270,7 @@
     },
     "nikshriv/hass_navien_water_heater": {
       "name": "nikshriv/hass_navien_water_heater",
-      "stars": 86,
+      "stars": 87,
       "description": "Home Assistant custom component for Navien water heaters using NaviLink",
       "all_prs": "https://github.com/nikshriv/hass_navien_water_heater/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Home automation",
@@ -286,7 +286,7 @@
     },
     "rvm/rvm": {
       "name": "rvm/rvm",
-      "stars": 5185,
+      "stars": 5184,
       "description": "Ruby enVironment Manager (RVM)",
       "all_prs": "https://github.com/rvm/rvm/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Dev tooling",
@@ -310,7 +310,7 @@
     },
     "thomasfr/hass-addons": {
       "name": "thomasfr/hass-addons",
-      "stars": 15,
+      "stars": 14,
       "description": "",
       "all_prs": "https://github.com/thomasfr/hass-addons/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Home automation",
@@ -400,7 +400,7 @@
       {
         "pr": 10,
         "x": 610.9,
-        "y": 159.2
+        "y": 160.2
       },
       {
         "pr": 11,
@@ -415,12 +415,12 @@
       {
         "pr": 13,
         "x": 716.0,
-        "y": 159.2
+        "y": 160.2
       },
       {
         "pr": 14,
         "x": 716.0,
-        "y": 159.2
+        "y": 160.2
       },
       {
         "pr": 15,
@@ -435,7 +435,7 @@
       {
         "pr": 17,
         "x": 833.2,
-        "y": 131.8
+        "y": 131.6
       },
       {
         "pr": 18,
@@ -445,22 +445,22 @@
       {
         "pr": 19,
         "x": 843.4,
-        "y": 122.2
+        "y": 121.9
       },
       {
         "pr": 20,
         "x": 845.5,
-        "y": 115.5
+        "y": 115.4
       },
       {
         "pr": 21,
         "x": 846.4,
-        "y": 115.5
+        "y": 115.4
       },
       {
         "pr": 22,
         "x": 846.4,
-        "y": 115.5
+        "y": 115.4
       }
     ],
     "labels": [
@@ -498,20 +498,20 @@
         "repo": "jeppesens/eufy-clean",
         "text": "eufy-clean",
         "x": 768.4,
-        "y": 103.5,
+        "y": 103.4,
         "leader": true,
         "px": 846.4,
-        "py": 115.5,
+        "py": 115.4,
         "lx": 839.4
       },
       {
         "repo": "jdeath/rd200v2",
         "text": "rd200v2",
         "x": 785.8,
-        "y": 158.2,
+        "y": 157.9,
         "leader": true,
         "px": 843.4,
-        "py": 122.2,
+        "py": 121.9,
         "lx": 836.4
       },
       {
@@ -528,20 +528,20 @@
         "repo": "nikshriv/hass_navien_water_heater",
         "text": "hass_navien_water_heater",
         "x": 660.0,
-        "y": 119.8,
+        "y": 119.6,
         "leader": true,
         "px": 833.2,
-        "py": 131.8,
+        "py": 131.6,
         "lx": 826.2
       },
       {
         "repo": "thomasfr/hass-addons",
         "text": "hass-addons",
         "x": 631.2,
-        "y": 163.2,
+        "y": 164.2,
         "leader": false,
         "px": 716.0,
-        "py": 159.2,
+        "py": 160.2,
         "lx": 709.0
       },
       {
