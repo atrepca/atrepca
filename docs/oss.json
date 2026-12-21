@@ -1,6 +1,6 @@
 {
   "user": "atrepca",
-  "generated": "2026-12-15",
+  "generated": "2026-12-21",
   "prs": [
     {
       "repo": "example42/puppet-splunk",
@@ -206,7 +206,7 @@
     },
     "antonbabenko/terraform-skill": {
       "name": "antonbabenko/terraform-skill",
-      "stars": 2536,
+      "stars": 2544,
       "description": "Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns",
       "all_prs": "https://github.com/antonbabenko/terraform-skill/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "AI tooling",
@@ -262,7 +262,7 @@
     },
     "mail-in-a-box/mailinabox": {
       "name": "mail-in-a-box/mailinabox",
-      "stars": 15489,
+      "stars": 15495,
       "description": "Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box.",
       "all_prs": "https://github.com/mail-in-a-box/mailinabox/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Self-hosting",
@@ -286,7 +286,7 @@
     },
     "rvm/rvm": {
       "name": "rvm/rvm",
-      "stars": 5184,
+      "stars": 5183,
       "description": "Ruby enVironment Manager (RVM)",
       "all_prs": "https://github.com/rvm/rvm/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Dev tooling",
@@ -302,7 +302,7 @@
     },
     "terraform-aws-modules/terraform-aws-rds-aurora": {
       "name": "terraform-aws-modules/terraform-aws-rds-aurora",
-      "stars": 420,
+      "stars": 419,
       "description": "Terraform module to create AWS RDS Aurora resources \ud83c\uddfa\ud83c\udde6",
       "all_prs": "https://github.com/terraform-aws-modules/terraform-aws-rds-aurora/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "IaC",
@@ -326,7 +326,7 @@
     },
     "voxpupuli/puppet-mongodb": {
       "name": "voxpupuli/puppet-mongodb",
-      "stars": 91,
+      "stars": 90,
       "description": "mongodb installation",
       "all_prs": "https://github.com/voxpupuli/puppet-mongodb/pulls?q=is:pr+author:atrepca+is:merged",
       "area": "Config management",
@@ -365,7 +365,7 @@
       {
         "pr": 3,
         "x": 114.6,
-        "y": 130.9
+        "y": 131.1
       },
       {
         "pr": 4,
@@ -430,7 +430,7 @@
       {
         "pr": 16,
         "x": 818.9,
-        "y": 77.3
+        "y": 77.2
       },
       {
         "pr": 17,
@@ -478,10 +478,10 @@
         "repo": "antonbabenko/terraform-skill",
         "text": "terraform-skill",
         "x": 706.9,
-        "y": 81.3,
+        "y": 81.2,
         "leader": false,
         "px": 818.9,
-        "py": 77.3,
+        "py": 77.2,
         "lx": 811.9
       },
       {
